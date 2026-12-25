@@ -1,1 +1,1 @@
-2026-10-20 13:41 non pubblicato · passo 1 · La Scatola non risponde: connessione al connettore scaduta dopo 30000 ms (CONNECT_TIMEOUT)
+2026-12-25 11:42 non pubblicato · passo 3 · La Scatola rifiuta la lettura degli intestatari (curated_reservation_contacts): "Invalid input: correct the named field and use the allowed value or bound."
